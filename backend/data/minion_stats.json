@@ -1,0 +1,1841 @@
+{
+  "metadata": {
+    "source_api": "https://api.hypixel.net/v2/resources/skyblock/items",
+    "calibrated_at": "2026-12-25T14:29:04.096488+00:00",
+    "total_api_items": 5962,
+    "total_api_items_with_npc_price": 2520,
+    "note": "NPC sell prices calibrated directly from Hypixel official Items API. Missing entries indicate no NPC sell value."
+  },
+  "defaults": {
+    "hopper_rate": 0.7,
+    "bazaar_tax_rate": 0.0125
+  },
+  "side_drops": {
+    "DIAMOND": {
+      "item_id": "DIAMOND",
+      "source_upgrade": "DIAMOND_SPREADING",
+      "amount_per_item": 0.1,
+      "npc_sell_price": 8
+    },
+    "CORRUPTED_FRAGMENT": {
+      "item_id": "CORRUPTED_FRAGMENT",
+      "source_upgrade": "CORRUPT_SOIL",
+      "amount_per_kill": 1.0,
+      "npc_sell_price": 1
+    },
+    "SULPHUR_ORE": {
+      "item_id": "SULPHUR_ORE",
+      "source_upgrade": "CORRUPT_SOIL",
+      "amount_per_kill": 1.0,
+      "npc_sell_price": 10
+    }
+  },
+  "fuels": {
+    "NONE": {
+      "item_id": null,
+      "display_name": "No Fuel",
+      "speed_bonus": 0.0,
+      "output_multiplier": 1.0,
+      "infinite": true,
+      "duration_hours": null
+    },
+    "ENCHANTED_LAVA_BUCKET": {
+      "item_id": "ENCHANTED_LAVA_BUCKET",
+      "display_name": "Enchanted Lava Bucket",
+      "speed_bonus": 0.25,
+      "output_multiplier": 1.0,
+      "infinite": true,
+      "duration_hours": null
+    },
+    "MAGMA_BUCKET": {
+      "item_id": "MAGMA_BUCKET",
+      "display_name": "Magma Bucket",
+      "speed_bonus": 0.3,
+      "output_multiplier": 1.0,
+      "infinite": true,
+      "duration_hours": null
+    },
+    "PLASMA_BUCKET": {
+      "item_id": "PLASMA_BUCKET",
+      "display_name": "Plasma Bucket",
+      "speed_bonus": 0.35,
+      "output_multiplier": 1.0,
+      "infinite": true,
+      "duration_hours": null
+    },
+    "HAMSTER_WHEEL": {
+      "item_id": "HAMSTER_WHEEL",
+      "display_name": "Hamster Wheel",
+      "speed_bonus": 0.5,
+      "output_multiplier": 1.0,
+      "infinite": false,
+      "duration_hours": 24
+    },
+    "FOUL_FLESH": {
+      "item_id": "FOUL_FLESH",
+      "display_name": "Foul Flesh",
+      "speed_bonus": 0.9,
+      "output_multiplier": 1.0,
+      "infinite": false,
+      "duration_hours": 5
+    },
+    "CATALYST": {
+      "item_id": "CATALYST",
+      "display_name": "Catalyst",
+      "speed_bonus": 0.0,
+      "output_multiplier": 3.0,
+      "infinite": false,
+      "duration_hours": 3
+    },
+    "HYPER_CATALYST": {
+      "item_id": "HYPER_CATALYST",
+      "display_name": "Hyper Catalyst",
+      "speed_bonus": 0.0,
+      "output_multiplier": 4.0,
+      "infinite": false,
+      "duration_hours": 6
+    }
+  },
+  "upgrades": {
+    "DIAMOND_SPREADING": {
+      "item_id": "DIAMOND_SPREADING",
+      "display_name": "Diamond Spreading",
+      "type": "upgrade",
+      "effect": "0.1 DIAMOND per generated item",
+      "side_drop_id": "DIAMOND",
+      "amount_per_item": 0.1
+    },
+    "CORRUPT_SOIL": {
+      "item_id": "CORRUPT_SOIL",
+      "display_name": "Corrupt Soil",
+      "type": "upgrade",
+      "effect": "1.0 CORRUPTED_FRAGMENT + 1.0 SULPHUR_ORE per mob kill (mob minions only)",
+      "mob_only": true,
+      "side_drops": {
+        "CORRUPTED_FRAGMENT": 1.0,
+        "SULPHUR_ORE": 1.0
+      }
+    },
+    "FLYCATCHER_UPGRADE": {
+      "item_id": "FLYCATCHER_UPGRADE",
+      "display_name": "Flycatcher",
+      "type": "upgrade",
+      "speed_bonus": 0.2
+    },
+    "MINION_EXPANDER": {
+      "item_id": "MINION_EXPANDER",
+      "display_name": "Minion Expander",
+      "type": "upgrade",
+      "speed_bonus": 0.05
+    },
+    "SUPER_COMPACTOR_3000": {
+      "item_id": "SUPER_COMPACTOR_3000",
+      "display_name": "Super Compactor 3000",
+      "type": "upgrade",
+      "effect": "Auto-compacts items into enchanted forms for Bazaar sale"
+    },
+    "ENCHANTED_HOPPER": {
+      "item_id": "ENCHANTED_HOPPER",
+      "display_name": "Enchanted Golden Hopper",
+      "type": "shipping",
+      "hopper_rate": 0.7
+    },
+    "BUDGET_HOPPER": {
+      "item_id": "BUDGET_HOPPER",
+      "display_name": "Budget Hopper",
+      "type": "shipping",
+      "hopper_rate": 0.5
+    }
+  },
+  "modifiers": {
+    "FREE_WILL": {
+      "item_id": "FREE_WILL",
+      "display_name": "Free Will",
+      "speed_bonus": 0.1,
+      "scope": "per_minion",
+      "loyalty_base_pct": 50,
+      "loyalty_per_tier_pct": 4
+    },
+    "MITHRIL_INFUSION": {
+      "item_id": "MITHRIL_INFUSION",
+      "display_name": "Mithril Infusion",
+      "speed_bonus": 0.1,
+      "scope": "per_minion"
+    },
+    "POSTCARD": {
+      "item_id": "POSTCARD",
+      "display_name": "Postcard",
+      "speed_bonus": 0.05,
+      "scope": "island_shared"
+    },
+    "BEACON": {
+      "item_id_template": "BEACON_{tier}",
+      "display_name": "Beacon",
+      "speed_bonus_per_tier": 0.02,
+      "max_tier": 5,
+      "scope": "island_shared"
+    }
+  },
+  "minion_aliases": {
+    "SLIME": "SLIME",
+    "SHEEP": "SHEEP",
+    "SNOW": "SNOW",
+    "CLAY": "CLAY",
+    "TARANTULA": "TARANTULA",
+    "TARA": "TARANTULA",
+    "SPIDER": "TARANTULA",
+    "MYCELIUM": "MYCELIUM",
+    "RED_SAND": "RED_SAND",
+    "REDSAND": "RED_SAND",
+    "INFERNO": "INFERNO",
+    "MAGMA": "MAGMA_CUBE",
+    "MAGMA_CUBE": "MAGMA_CUBE",
+    "REVENANT": "REVENANT",
+    "REV": "REVENANT",
+    "VOIDLING": "VOIDLING",
+    "VAMPIRE": "VAMPIRE",
+    "DIAMOND": "DIAMOND",
+    "IRON": "IRON",
+    "GOLD": "GOLD",
+    "LAPIS": "LAPIS",
+    "REDSTONE": "REDSTONE",
+    "COBBLESTONE": "COBBLESTONE",
+    "COBBLE": "COBBLESTONE",
+    "COAL": "COAL",
+    "OBSIDIAN": "OBSIDIAN",
+    "MELON": "MELON",
+    "WHEAT": "WHEAT",
+    "CARROT": "CARROT",
+    "POTATO": "POTATO",
+    "PIG": "PIG",
+    "COW": "COW",
+    "CHICKEN": "CHICKEN",
+    "ENDERMAN": "ENDERMAN",
+    "BLAZE": "BLAZE",
+    "GHAST": "GHAST",
+    "ICE": "ICE",
+    "MITHRIL": "MITHRIL",
+    "HARD_STONE": "HARD_STONE",
+    "HARDSTONE": "HARD_STONE",
+    "GLOWSTONE": "GLOWSTONE",
+    "QUARTZ": "QUARTZ",
+    "SAND": "SAND",
+    "GRAVEL": "GRAVEL",
+    "FISHING": "FISHING"
+  },
+  "minions": {
+    "SLIME": {
+      "display_name": "Slime Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 19,
+        "8": 19,
+        "9": 16,
+        "10": 16,
+        "11": 12
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "SLIME_BALL",
+          "amount_per_harvest": 1.8,
+          "npc_sell_price": 5
+        }
+      ]
+    },
+    "SHEEP": {
+      "display_name": "Sheep Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 24,
+        "2": 24,
+        "3": 22,
+        "4": 22,
+        "5": 20,
+        "6": 20,
+        "7": 18,
+        "8": 18,
+        "9": 16,
+        "10": 16,
+        "11": 12,
+        "12": 9
+      },
+      "tier_storage": {
+        "1": 128,
+        "2": 256,
+        "3": 256,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "MUTTON",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 5
+        },
+        {
+          "item_id": "WOOL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 2
+        }
+      ]
+    },
+    "SNOW": {
+      "display_name": "Snow Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 13,
+        "2": 13,
+        "3": 12,
+        "4": 12,
+        "5": 11,
+        "6": 11,
+        "7": 9.5,
+        "8": 9.5,
+        "9": 8,
+        "10": 8,
+        "11": 6.5,
+        "12": 5.8
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "SNOW_BALL",
+          "amount_per_harvest": 4.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "CLAY": {
+      "display_name": "Clay Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 32,
+        "2": 32,
+        "3": 30,
+        "4": 30,
+        "5": 27.5,
+        "6": 27.5,
+        "7": 24,
+        "8": 24,
+        "9": 20,
+        "10": 20,
+        "11": 16,
+        "12": 14
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "CLAY_BALL",
+          "amount_per_harvest": 4.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "TARANTULA": {
+      "display_name": "Tarantula Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 29,
+        "2": 29,
+        "3": 26,
+        "4": 26,
+        "5": 23,
+        "6": 23,
+        "7": 19,
+        "8": 19,
+        "9": 14.5,
+        "10": 14.5,
+        "11": 10,
+        "12": 8
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "STRING",
+          "amount_per_harvest": 3.16,
+          "npc_sell_price": 3
+        },
+        {
+          "item_id": "SPIDER_EYE",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        },
+        {
+          "item_id": "IRON_INGOT",
+          "amount_per_harvest": 0.2,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "MYCELIUM": {
+      "display_name": "Mycelium Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 26,
+        "2": 25,
+        "3": 24,
+        "4": 23,
+        "5": 22,
+        "6": 21,
+        "7": 20,
+        "8": 19,
+        "9": 18,
+        "10": 16,
+        "11": 13,
+        "12": 11
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 128,
+        "3": 192,
+        "4": 320,
+        "5": 384,
+        "6": 512,
+        "7": 576,
+        "8": 704,
+        "9": 768,
+        "10": 896,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "MYCEL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 5
+        }
+      ]
+    },
+    "RED_SAND": {
+      "display_name": "Red Sand Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 26,
+        "2": 25,
+        "3": 24,
+        "4": 23,
+        "5": 22,
+        "6": 21,
+        "7": 20,
+        "8": 19,
+        "9": 18,
+        "10": 16,
+        "11": 13,
+        "12": 11
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 128,
+        "3": 192,
+        "4": 320,
+        "5": 384,
+        "6": 512,
+        "7": 576,
+        "8": 704,
+        "9": 768,
+        "10": 896,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "SAND:1",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 5
+        }
+      ]
+    },
+    "INFERNO": {
+      "display_name": "Inferno Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 11,
+      "tier_tba": {
+        "2": 982,
+        "3": 950,
+        "4": 919,
+        "5": 886,
+        "6": 855,
+        "7": 823,
+        "8": 792,
+        "9": 760,
+        "10": 728,
+        "11": 697
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "CRUDE_GABAGOOL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "MAGMA_CUBE": {
+      "display_name": "Magma Cube Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 32,
+        "2": 32,
+        "3": 30,
+        "4": 30,
+        "5": 28,
+        "6": 28,
+        "7": 25,
+        "8": 25,
+        "9": 22,
+        "10": 22,
+        "11": 18,
+        "12": 16
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "MAGMA_CREAM",
+          "amount_per_harvest": 1.8,
+          "npc_sell_price": 8
+        }
+      ]
+    },
+    "REVENANT": {
+      "display_name": "Revenant Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 29,
+        "2": 29,
+        "3": 26,
+        "4": 26,
+        "5": 23,
+        "6": 23,
+        "7": 19,
+        "8": 19,
+        "9": 14.5,
+        "10": 14.5,
+        "11": 10,
+        "12": 8
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "ROTTEN_FLESH",
+          "amount_per_harvest": 3.0,
+          "npc_sell_price": 2
+        },
+        {
+          "item_id": "DIAMOND",
+          "amount_per_harvest": 0.2,
+          "npc_sell_price": 8
+        }
+      ]
+    },
+    "VOIDLING": {
+      "display_name": "Voidling Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 45,
+        "2": 45,
+        "3": 42,
+        "4": 42,
+        "5": 39,
+        "6": 39,
+        "7": 35,
+        "8": 35,
+        "9": 30,
+        "10": 30,
+        "11": 24
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "OBSIDIAN",
+          "amount_per_harvest": 2.3,
+          "npc_sell_price": 7
+        },
+        {
+          "item_id": "QUARTZ",
+          "amount_per_harvest": 0.4,
+          "npc_sell_price": 4
+        }
+      ]
+    },
+    "VAMPIRE": {
+      "display_name": "Vampire Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 190,
+        "2": 190,
+        "3": 175,
+        "4": 175,
+        "5": 160,
+        "6": 160,
+        "7": 140,
+        "8": 140,
+        "9": 117,
+        "10": 117,
+        "11": 95
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "HEMOVIBE",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 100
+        }
+      ]
+    },
+    "DIAMOND": {
+      "display_name": "Diamond Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 29,
+        "2": 29,
+        "3": 27,
+        "4": 27,
+        "5": 25,
+        "6": 25,
+        "7": 22,
+        "8": 22,
+        "9": 19,
+        "10": 19,
+        "11": 15,
+        "12": 12
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "DIAMOND",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 8
+        }
+      ]
+    },
+    "IRON": {
+      "display_name": "Iron Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 17,
+        "2": 17,
+        "3": 15,
+        "4": 15,
+        "5": 14,
+        "6": 14,
+        "7": 12,
+        "8": 12,
+        "9": 10,
+        "10": 10,
+        "11": 8,
+        "12": 7
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "IRON_INGOT",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "GOLD": {
+      "display_name": "Gold Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 22,
+        "2": 22,
+        "3": 20,
+        "4": 20,
+        "5": 18,
+        "6": 18,
+        "7": 16,
+        "8": 16,
+        "9": 14,
+        "10": 14,
+        "11": 11,
+        "12": 9
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "GOLD_INGOT",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "LAPIS": {
+      "display_name": "Lapis Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 29,
+        "2": 29,
+        "3": 27,
+        "4": 27,
+        "5": 25,
+        "6": 25,
+        "7": 23,
+        "8": 23,
+        "9": 21,
+        "10": 21,
+        "11": 18,
+        "12": 16
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "INK_SACK:4",
+          "amount_per_harvest": 6.0,
+          "npc_sell_price": 0.5
+        }
+      ]
+    },
+    "REDSTONE": {
+      "display_name": "Redstone Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 29,
+        "2": 29,
+        "3": 27,
+        "4": 27,
+        "5": 25,
+        "6": 25,
+        "7": 23,
+        "8": 23,
+        "9": 21,
+        "10": 21,
+        "11": 18,
+        "12": 16
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "REDSTONE",
+          "amount_per_harvest": 4.5,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "COBBLESTONE": {
+      "display_name": "Cobblestone Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 14,
+        "2": 14,
+        "3": 12,
+        "4": 12,
+        "5": 10,
+        "6": 10,
+        "7": 9,
+        "8": 9,
+        "9": 8,
+        "10": 8,
+        "11": 7,
+        "12": 6
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "COBBLESTONE",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "COAL": {
+      "display_name": "Coal Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 15,
+        "2": 15,
+        "3": 13,
+        "4": 13,
+        "5": 12,
+        "6": 12,
+        "7": 10,
+        "8": 10,
+        "9": 9,
+        "10": 9,
+        "11": 7,
+        "12": 6
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "COAL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "OBSIDIAN": {
+      "display_name": "Obsidian Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 45,
+        "2": 45,
+        "3": 42,
+        "4": 42,
+        "5": 39,
+        "6": 39,
+        "7": 35,
+        "8": 35,
+        "9": 30,
+        "10": 30,
+        "11": 24,
+        "12": 21
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "OBSIDIAN",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 7
+        }
+      ]
+    },
+    "MELON": {
+      "display_name": "Melon Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 24,
+        "2": 24,
+        "3": 22.5,
+        "4": 22.5,
+        "5": 21,
+        "6": 21,
+        "7": 18.5,
+        "8": 18.5,
+        "9": 16,
+        "10": 16,
+        "11": 13,
+        "12": 10
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "MELON",
+          "amount_per_harvest": 5.0,
+          "npc_sell_price": 0.5
+        }
+      ]
+    },
+    "WHEAT": {
+      "display_name": "Wheat Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 15,
+        "2": 15,
+        "3": 13,
+        "4": 13,
+        "5": 11,
+        "6": 11,
+        "7": 10,
+        "8": 10,
+        "9": 9,
+        "10": 9,
+        "11": 8,
+        "12": 7
+      },
+      "tier_storage": {
+        "1": 128,
+        "2": 256,
+        "3": 256,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "WHEAT",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 2.5
+        },
+        {
+          "item_id": "SEEDS",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "CARROT": {
+      "display_name": "Carrot Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 20,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 16,
+        "6": 16,
+        "7": 14,
+        "8": 14,
+        "9": 12,
+        "10": 12,
+        "11": 10,
+        "12": 8
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "CARROT_ITEM",
+          "amount_per_harvest": 3.0,
+          "npc_sell_price": 1.5
+        }
+      ]
+    },
+    "POTATO": {
+      "display_name": "Potato Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 20,
+        "2": 20,
+        "3": 18,
+        "4": 18,
+        "5": 16,
+        "6": 16,
+        "7": 14,
+        "8": 14,
+        "9": 12,
+        "10": 12,
+        "11": 10,
+        "12": 8
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "POTATO_ITEM",
+          "amount_per_harvest": 3.0,
+          "npc_sell_price": 1.5
+        }
+      ]
+    },
+    "PIG": {
+      "display_name": "Pig Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 20,
+        "8": 20,
+        "9": 17,
+        "10": 17,
+        "11": 13,
+        "12": 10
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "PORK",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 5
+        }
+      ]
+    },
+    "COW": {
+      "display_name": "Cow Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 20,
+        "8": 20,
+        "9": 17,
+        "10": 17,
+        "11": 13,
+        "12": 10
+      },
+      "tier_storage": {
+        "1": 128,
+        "2": 256,
+        "3": 256,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "RAW_BEEF",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 4
+        },
+        {
+          "item_id": "LEATHER",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "CHICKEN": {
+      "display_name": "Chicken Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 20,
+        "8": 20,
+        "9": 18,
+        "10": 18,
+        "11": 15,
+        "12": 12
+      },
+      "tier_storage": {
+        "1": 192,
+        "2": 320,
+        "3": 320,
+        "4": 448,
+        "5": 448,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "RAW_CHICKEN",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 4
+        },
+        {
+          "item_id": "FEATHER",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "ENDERMAN": {
+      "display_name": "Enderman Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 32,
+        "2": 32,
+        "3": 30,
+        "4": 30,
+        "5": 28,
+        "6": 28,
+        "7": 25,
+        "8": 25,
+        "9": 22,
+        "10": 22,
+        "11": 18
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "ENDER_PEARL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 7
+        }
+      ]
+    },
+    "BLAZE": {
+      "display_name": "Blaze Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 33,
+        "2": 33,
+        "3": 31,
+        "4": 31,
+        "5": 28.5,
+        "6": 28.5,
+        "7": 25,
+        "8": 25,
+        "9": 21,
+        "10": 21,
+        "11": 16.5,
+        "12": 15
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "BLAZE_ROD",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 9
+        }
+      ]
+    },
+    "GHAST": {
+      "display_name": "Ghast Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": true,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 50,
+        "2": 50,
+        "3": 47,
+        "4": 47,
+        "5": 44,
+        "6": 44,
+        "7": 41,
+        "8": 41,
+        "9": 38,
+        "10": 38,
+        "11": 32,
+        "12": 30
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "GHAST_TEAR",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 16
+        }
+      ]
+    },
+    "ICE": {
+      "display_name": "Ice Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 14,
+        "2": 14,
+        "3": 12,
+        "4": 12,
+        "5": 10,
+        "6": 10,
+        "7": 9,
+        "8": 9,
+        "9": 8,
+        "10": 8,
+        "11": 7,
+        "12": 6
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "ICE",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 0.5
+        }
+      ]
+    },
+    "MITHRIL": {
+      "display_name": "Mithril Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 80,
+        "2": 80,
+        "3": 75,
+        "4": 75,
+        "5": 70,
+        "6": 70,
+        "7": 65,
+        "8": 65,
+        "9": 60,
+        "10": 60,
+        "11": 55,
+        "12": 50
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "MITHRIL_ORE",
+          "amount_per_harvest": 2.0,
+          "npc_sell_price": 8
+        }
+      ]
+    },
+    "HARD_STONE": {
+      "display_name": "Hard Stone Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 14,
+        "2": 14,
+        "3": 12,
+        "4": 12,
+        "5": 10,
+        "6": 10,
+        "7": 9,
+        "8": 9,
+        "9": 8,
+        "10": 8,
+        "11": 7,
+        "12": 6
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "HARD_STONE",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 1
+        }
+      ]
+    },
+    "GLOWSTONE": {
+      "display_name": "Glowstone Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 25,
+        "2": 25,
+        "3": 23,
+        "4": 23,
+        "5": 21,
+        "6": 21,
+        "7": 19,
+        "8": 19,
+        "9": 16,
+        "10": 16,
+        "11": 13,
+        "12": 11
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "GLOWSTONE_DUST",
+          "amount_per_harvest": 3.0,
+          "npc_sell_price": 2
+        }
+      ]
+    },
+    "QUARTZ": {
+      "display_name": "Quartz Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 22.5,
+        "2": 22.5,
+        "3": 21,
+        "4": 21,
+        "5": 19,
+        "6": 19,
+        "7": 17,
+        "8": 17,
+        "9": 14.5,
+        "10": 14.5,
+        "11": 11.5,
+        "12": 10
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "QUARTZ",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 4
+        }
+      ]
+    },
+    "SAND": {
+      "display_name": "Sand Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 19,
+        "8": 19,
+        "9": 16,
+        "10": 16,
+        "11": 13
+      },
+      "tier_storage": {
+        "1": 64,
+        "2": 192,
+        "3": 192,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "SAND",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 2
+        }
+      ]
+    },
+    "GRAVEL": {
+      "display_name": "Gravel Minion",
+      "actions_per_harvest": 2,
+      "mob_minion": false,
+      "max_tier": 11,
+      "tier_tba": {
+        "1": 26,
+        "2": 26,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 22,
+        "7": 19,
+        "8": 19,
+        "9": 16,
+        "10": 16,
+        "11": 13
+      },
+      "tier_storage": {
+        "1": 128,
+        "2": 256,
+        "3": 256,
+        "4": 384,
+        "5": 384,
+        "6": 576,
+        "7": 576,
+        "8": 768,
+        "9": 768,
+        "10": 960,
+        "11": 960
+      },
+      "drops": [
+        {
+          "item_id": "GRAVEL",
+          "amount_per_harvest": 1.0,
+          "npc_sell_price": 3
+        }
+      ]
+    },
+    "FISHING": {
+      "display_name": "Fishing Minion",
+      "actions_per_harvest": 1,
+      "mob_minion": false,
+      "max_tier": 12,
+      "tier_tba": {
+        "1": 75,
+        "2": 75,
+        "3": 67,
+        "4": 67,
+        "5": 59,
+        "6": 59,
+        "7": 51,
+        "8": 51,
+        "9": 43,
+        "10": 53,
+        "11": 35,
+        "12": 15
+      },
+      "tier_storage": {
+        "1": 640,
+        "2": 640,
+        "3": 640,
+        "4": 704,
+        "5": 704,
+        "6": 768,
+        "7": 768,
+        "8": 832,
+        "9": 832,
+        "10": 896,
+        "11": 960,
+        "12": 960
+      },
+      "drops": [
+        {
+          "item_id": "RAW_FISH",
+          "amount_per_harvest": 0.5,
+          "npc_sell_price": 6
+        },
+        {
+          "item_id": "RAW_FISH:1",
+          "amount_per_harvest": 0.25,
+          "npc_sell_price": 10
+        },
+        {
+          "item_id": "RAW_FISH:2",
+          "amount_per_harvest": 0.04,
+          "npc_sell_price": 20
+        },
+        {
+          "item_id": "RAW_FISH:3",
+          "amount_per_harvest": 0.12,
+          "npc_sell_price": 15
+        },
+        {
+          "item_id": "PRISMARINE_SHARD",
+          "amount_per_harvest": 0.03,
+          "npc_sell_price": 5
+        },
+        {
+          "item_id": "PRISMARINE_CRYSTALS",
+          "amount_per_harvest": 0.03,
+          "npc_sell_price": 5
+        },
+        {
+          "item_id": "SPONGE",
+          "amount_per_harvest": 0.03,
+          "npc_sell_price": 20
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hypixel SkyBlock 經濟套利與產線 AI 顧問</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">SB</div>
+      <div>
+        <h1>Hypixel SkyBlock 經濟套利與產線 AI 顧問</h1>
+        <p class="subtitle">即時官方 Bazaar / AH 快取 · 零幻覺 Tool-Use 運算 · 官方材質圖示驗證</p>
+      </div>
+    </div>
+
+    <div class="status-cluster">
+      <div class="pill model-pill" id="model-pill" title="目前使用之 Groq 模型">
+        <span class="pill-label">Model</span>
+        <span class="pill-value" id="model-name">Groq / ...</span>
+      </div>
+
+      <div class="pill cache-pill" id="cache-pill">
+        <span class="status-dot warming" id="status-dot"></span>
+        <span id="cache-state-text">快取暖機中…</span>
+      </div>
+
+      <div class="metrics-strip">
+        <span>BZ: <strong id="bz-count">0</strong></span>
+        <span class="sep">|</span>
+        <span>AH: <strong id="ah-count">0</strong></span>
+        <span class="sep">|</span>
+        <span id="last-updated-text">等待首次更新</span>
+      </div>
+
+      <button type="button" class="shutdown-btn" id="shutdown-btn" title="安全關閉本機後端伺服器">關閉伺服器</button>
+    </div>
+  </header>
+
+  <section class="quick-bar" aria-label="推薦提問">
+    <span class="quick-label">不知道怎麼提問嗎？你可以試試...</span>
+    <button type="button" class="quick-btn" data-prompt="幫我算現在買材料做 Super Compactor 3000 會賺錢嗎？">Super Compactor 3000 套利</button>
+    <button type="button" class="quick-btn" data-prompt="現在自己合成 Hyperion 去拍賣場賣划算嗎？">Hyperion AH 合成分析</button>
+    <button type="button" class="quick-btn" data-prompt="我有 T11 Slime Minion，怎麼配最賺？如果只插 50% 的 Budget Hopper 跟賣市集差多少？">T11 Slime Minion 配裝</button>
+    <button type="button" class="quick-btn" data-prompt="我有 T11 Slime Minion，單隻配件預算 300 萬內怎麼配最賺？如果我想幫它用 Free Will 會有什麼效果和風險？">300 萬預算＋Free Will</button>
+    <button type="button" class="quick-btn" data-prompt="Check current bazaar price for ENCHANTED_COBBLESTONE">英文即時查價</button>
+    <button type="button" class="quick-btn" data-prompt="幫我查『超級無敵不存在神劍』以及『PET』現在多少錢？">無效物品防呆</button>
+  </section>
+
+  <main class="workspace">
+    <section class="chat-panel">
+      <div class="panel-header">
+        <h2>AI 對話分析</h2>
+        <button type="button" class="ghost-btn" id="clear-btn">清除對話</button>
+      </div>
+
+      <div class="chat-feed" id="chat-feed">
+        <div class="msg assistant">
+          <div class="msg-meta">AI 顧問 · 就緒提示</div>
+          <div class="msg-body">
+            <p>歡迎使用 <strong>Hypixel SkyBlock 經濟套利與產線 AI 顧問</strong>！</p>
+            <p>您可以直接輸入英文遊戲專有名詞（如「Super Compactor 3000」、「Hyperion」、「T11 Slime Minion」），也支援台灣玩家中文俗稱（如「巨劍」、「海神」、「史萊姆苦工」）。所有物價、稅費、ROI 與 Minion 每日收益皆由 Python 工具讀取官方即時快取計算，杜絕 LLM 心算幻覺。</p>
+            <p>點選上方<strong>推薦提問</strong>按鈕即可立即體驗，每則回覆下方皆可展開 <strong>AI Tool-Use 執行紀錄</strong> 檢視原始數據。</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="chat-input-area" id="chat-form">
+        <textarea
+          id="chat-input"
+          rows="1"
+          placeholder="輸入想查詢的 Skyblock 物品、套利或 Minion 問題...（Enter 送出）"
+        ></textarea>
+        <button type="submit" class="send-btn" id="send-btn">送出</button>
+      </form>
+    </section>
+
+    <aside class="cards-panel">
+      <div class="panel-header">
+        <h2>官方物品視覺卡片</h2>
+        <span class="card-count-badge" id="card-count">0 項</span>
+      </div>
+
+      <div class="cards-container" id="cards-container">
+        <div class="empty-state">
+          <div class="empty-icon">▣</div>
+          <p>查詢後將自動在此顯示官方材質圖示、3D 頭顱、套利損益與 Minion 通路收益對比卡片。</p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

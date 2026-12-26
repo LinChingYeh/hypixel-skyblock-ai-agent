@@ -1,0 +1,140 @@
+INFO:     Started server process [6644]
+INFO:     Waiting for application startup.
+2026-12-21 22:43:09,507 [INFO] skyblock_api: [Startup] Initializing SkyBlock AI Advisor backend...
+2026-12-21 22:43:09,536 [INFO] skyblock_api: [Startup] Starting initial Hypixel market cache warmup...
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:10,967 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=0 "HTTP/1.1 200 OK"
+2026-12-21 22:43:11,009 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/bazaar "HTTP/1.1 200 OK"
+2026-12-21 22:43:11,814 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=1 "HTTP/1.1 200 OK"
+2026-12-21 22:43:11,929 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=2 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:12,588 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=5 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,602 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=9 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,611 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=4 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,627 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=7 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,740 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=10 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,793 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=6 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,821 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=11 "HTTP/1.1 200 OK"
+2026-12-21 22:43:12,964 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=12 "HTTP/1.1 200 OK"
+2026-12-21 22:43:13,460 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=8 "HTTP/1.1 200 OK"
+2026-12-21 22:43:13,553 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=3 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:15,918 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=13 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:16,823 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=14 "HTTP/1.1 200 OK"
+2026-12-21 22:43:16,833 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=15 "HTTP/1.1 200 OK"
+2026-12-21 22:43:17,614 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=16 "HTTP/1.1 200 OK"
+2026-12-21 22:43:17,879 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=17 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:18,322 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=18 "HTTP/1.1 200 OK"
+2026-12-21 22:43:19,497 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=19 "HTTP/1.1 200 OK"
+2026-12-21 22:43:19,519 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=20 "HTTP/1.1 200 OK"
+2026-12-21 22:43:19,734 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=23 "HTTP/1.1 200 OK"
+2026-12-21 22:43:19,858 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=21 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:20,130 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=24 "HTTP/1.1 200 OK"
+2026-12-21 22:43:20,269 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=25 "HTTP/1.1 200 OK"
+2026-12-21 22:43:20,387 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=22 "HTTP/1.1 200 OK"
+2026-12-21 22:43:20,633 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=26 "HTTP/1.1 200 OK"
+2026-12-21 22:43:20,746 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=27 "HTTP/1.1 200 OK"
+2026-12-21 22:43:22,041 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=28 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:23,294 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=29 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:24,703 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=30 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:28,576 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=31 "HTTP/1.1 200 OK"
+2026-12-21 22:43:29,503 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=34 "HTTP/1.1 200 OK"
+2026-12-21 22:43:29,769 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=32 "HTTP/1.1 200 OK"
+2026-12-21 22:43:29,776 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=35 "HTTP/1.1 200 OK"
+2026-12-21 22:43:29,812 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=36 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:30,187 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=33 "HTTP/1.1 200 OK"
+2026-12-21 22:43:31,206 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=37 "HTTP/1.1 200 OK"
+2026-12-21 22:43:31,299 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=38 "HTTP/1.1 200 OK"
+2026-12-21 22:43:31,709 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=40 "HTTP/1.1 200 OK"
+2026-12-21 22:43:31,986 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=39 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:33,495 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=41 "HTTP/1.1 200 OK"
+2026-12-21 22:43:33,928 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=42 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:34,392 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=43 "HTTP/1.1 200 OK"
+2026-12-21 22:43:34,680 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=44 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+2026-12-21 22:43:39,750 [INFO] skyblock_api: [Startup] Warmup finished in 30.21s | bazaar_ok=True (2263) | ah_ok=True (2427)
+INFO:     127.0.0.1:12923 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /static/icons/HYPERION.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /static/icons/default_placeholder.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12923 - "GET /api/item/ENCHANTED_COBBLESTONE HTTP/1.1" 200 OK
+2026-12-21 22:43:41,613 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:43:42,459 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:43:44,090 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "POST /api/chat HTTP/1.1" 200 OK
+2026-12-21 22:43:46,276 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:43:46,276 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 5.000000 seconds
+2026-12-21 22:43:52,239 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:43:52,240 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-21 22:43:53,820 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:43:53,993 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:43:53,993 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 13.000000 seconds
+2026-12-21 22:44:08,210 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:44:08,506 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:44:08,506 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 3.000000 seconds
+2026-12-21 22:44:11,125 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/bazaar "HTTP/1.1 200 OK"
+2026-12-21 22:44:11,388 [INFO] skyblock_api: [Cache] Bazaar refreshed: 2263 items (1.67s)
+2026-12-21 22:44:11,680 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:44:11,680 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+2026-12-21 22:44:13,686 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:44:13,876 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:44:13,876 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 20.000000 seconds
+2026-12-21 22:44:36,536 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "POST /api/chat HTTP/1.1" 200 OK
+2026-12-21 22:44:38,716 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:44:38,716 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+2026-12-21 22:44:41,049 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=0 "HTTP/1.1 200 OK"
+2026-12-21 22:44:41,104 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-21 22:44:41,292 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 22:44:41,292 [INFO] groq._base_client: Retrying request to /openai/v1/chat/completions in 15.000000 seconds
+2026-12-21 22:44:42,303 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=1 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,300 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=9 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,339 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=6 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,395 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=2 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,396 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=11 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,589 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=8 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,618 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=7 "HTTP/1.1 200 OK"
+2026-12-21 22:44:43,660 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=3 "HTTP/1.1 200 OK"
+2026-12-21 22:44:44,348 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=12 "HTTP/1.1 200 OK"
+2026-12-21 22:44:44,715 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=5 "HTTP/1.1 200 OK"
+2026-12-21 22:44:44,758 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=10 "HTTP/1.1 200 OK"
+2026-12-21 22:44:45,623 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=4 "HTTP/1.1 200 OK"
+2026-12-21 22:44:46,360 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=13 "HTTP/1.1 200 OK"
+2026-12-21 22:44:47,161 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=14 "HTTP/1.1 200 OK"
+2026-12-21 22:44:47,723 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=15 "HTTP/1.1 200 OK"
+2026-12-21 22:44:49,272 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=16 "HTTP/1.1 200 OK"
+2026-12-21 22:44:49,322 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=18 "HTTP/1.1 200 OK"
+2026-12-21 22:44:49,360 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=17 "HTTP/1.1 200 OK"
+2026-12-21 22:44:50,284 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=19 "HTTP/1.1 200 OK"
+2026-12-21 22:44:50,320 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=20 "HTTP/1.1 200 OK"
+2026-12-21 22:44:51,012 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=21 "HTTP/1.1 200 OK"
+2026-12-21 22:44:51,968 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=22 "HTTP/1.1 200 OK"
+2026-12-21 22:44:51,982 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=23 "HTTP/1.1 200 OK"
+2026-12-21 22:44:52,335 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=24 "HTTP/1.1 200 OK"
+2026-12-21 22:44:52,550 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=25 "HTTP/1.1 200 OK"
+2026-12-21 22:44:52,791 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=26 "HTTP/1.1 200 OK"
+2026-12-21 22:44:53,359 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=27 "HTTP/1.1 200 OK"
+2026-12-21 22:44:54,556 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=29 "HTTP/1.1 200 OK"
+2026-12-21 22:44:54,570 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=28 "HTTP/1.1 200 OK"
+2026-12-21 22:44:55,471 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=30 "HTTP/1.1 200 OK"
+2026-12-21 22:44:56,077 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=31 "HTTP/1.1 200 OK"
+2026-12-21 22:44:56,164 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=32 "HTTP/1.1 200 OK"
+2026-12-21 22:44:57,764 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=34 "HTTP/1.1 200 OK"
+2026-12-21 22:44:57,873 [INFO] httpx: HTTP Request: GET https://api.hypixel.net/v2/skyblock/auctions?page=33 "HTTP/1.1 200 OK"
+2026-12-21 22:44:58,733 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12923 - "POST /api/chat HTTP/1.1" 200 OK
