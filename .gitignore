@@ -8,3 +8,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 backend/static/icons/vanilla_cache/
+*.log
+*.pdf

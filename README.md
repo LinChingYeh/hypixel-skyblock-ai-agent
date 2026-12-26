@@ -90,6 +90,15 @@
 
 ---
 
+## 本機實測與 API Key 說明
+
+1. **為何專案不含 `.env`**：為遵守資安規範（且 GitHub 與 API 平台會自動偵測並撤銷公開儲存庫中的金鑰），本專案未上傳含真實金鑰的 `.env`，僅提供 `.env.example` 範本。
+2. **免費取得 Groq API Key（約 1 分鐘）**：若需於本機實際測試，請前往 [Groq Console](https://console.groq.com) 免費註冊帳號並建立 API Key，將根目錄 `.env.example` 複製改名為 `.env`，把金鑰貼入 `GROQ_API_KEY=` 後雙擊 `start_app.bat` 即可一鍵啟動。
+3. **免費額度備援模型提示**：預設模型為 `groq:openai/gpt-oss-120b`；若測試時遇到免費方案單日限流，可直接在 `.env` 將 `GROQ_MODEL` 改為 `groq:qwen/qwen3.8-27b` 或 `groq:openai/gpt-oss-20b` 並重啟伺服器。
+4. **免安裝快速檢視**：若不方便設定本機環境，可直接觀看頁首的 **[YouTube 實機展示影片](https://youtu.be/lfgiv0VsX5I)** 與上方實測截圖。
+
+---
+
 ## 本機快速啟動指南（Windows）
 
 > 專案已內建預處理完成之輕量索引（`backend/data/*.json`）與官方材質圖示（`backend/static/icons/*.png`），下載後無須額外取得龐大的 `raw_assets/` 即可直接執行。
